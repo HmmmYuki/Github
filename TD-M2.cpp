@@ -1,9 +1,9 @@
-#include <iostream>
-
-int age = 17;
-if (age >= 18) {
-    std::cout << "Tu es majeur." << std::endl;
-}
-else {
-    std::cout << "Tu es mineur." << std::endl;
+int niveauAlerte(double t) {
+if (t > 32) {
+    return 2;
+} else if (t > 27 || t < 18) {          // ici, on sait déjà que batterie >= 10
+    return 1;
+} else {
+    return 0;
+    }
 }
